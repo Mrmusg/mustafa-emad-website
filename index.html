@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mustafa Emad | Personal Website</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #171717;
+            line-height: 1.8;
+        }
+
+        /* Navigation */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #ed7435;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #ed7435;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 60px 10%;
+            background: #fafafa;
+        }
+
+        .hero small {
+            color: #ed7435;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 8vw, 85px);
+            line-height: 1.15;
+            max-width: 850px;
+            letter-spacing: -3px;
+        }
+
+        .hero h1 span {
+            color: #ed7435;
+        }
+
+        .hero p {
+            margin-top: 25px;
+            color: #777;
+            font-size: 17px;
+        }
+
+        .scroll {
+            margin-top: 55px;
+            color: #999;
+            font-size: 13px;
+        }
+
+        /* About Section */
+
+        section {
+            padding: 100px 10%;
+        }
+
+        .section-label {
+            color: #ed7435;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            font-size: 42px;
+            margin-bottom: 35px;
+        }
+
+        .about-text {
+            max-width: 750px;
+            font-size: 18px;
+            color: #555;
+        }
+
+        .about-text p {
+            margin-bottom: 25px;
+        }
+
+        /* Engineer Section */
+
+        .engineer {
+            background: #171717;
+            color: white;
+        }
+
+        .engineer p {
+            color: #bdbdbd;
+            max-width: 750px;
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .engineer h2 {
+            color: #ffffff;
+        }
+
+        .engineer-word {
+            color: #ed7435 !important;
+            font-size: 35px !important;
+            font-weight: bold;
+            letter-spacing: 2px;
+            line-height: 1.7;
+        }
+
+        /* Final Section */
+
+        .final {
+            text-align: center;
+            background: #fafafa;
+            padding: 110px 20px;
+        }
+
+        .final h2 {
+            font-size: clamp(35px, 7vw, 65px);
+            margin: 0;
+        }
+
+        .final h2 span {
+            color: #ed7435;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            background: white;
+            color: #888;
+            font-size: 13px;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 600px) {
+
+            nav {
+                padding: 18px 5%;
+            }
+
+            nav a {
+                margin-left: 10px;
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 50px 7%;
+            }
+
+            section {
+                padding: 75px 7%;
+            }
+
+            h2 {
+                font-size: 34px;
+            }
+
+            .about-text,
+            .engineer p {
+                font-size: 16px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+            MUSTAFA<span>.</span>
+        </div>
+
+        <div>
+            <a href="#about">About</a>
+            <a href="#engineer">Engineer</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Welcome -->
+
+    <header class="hero">
+
+        <small>PERSONAL WEBSITE / 2026</small>
+
+        <h1>
+            Welcome to
+            <span>Mustafa Emad</span>
+            Website.
+        </h1>
+
+        <p>
+            A website. A person. Absolutely no idea why.
+        </p>
+
+        <div class="scroll">
+            ↓ SCROLL DOWN TO DISCOVER
+        </div>
+
+    </header>
+
+
+  
+<!-- Biography Section -->
+
+<section id="about">
+
+    <div class="section-label">
+        01 / ABOUT ME
+    </div>
+
+    <h2 dir="rtl" style="text-align: right;">
+        السيرة الذاتية
+    </h2>
+
+    <div class="about-text" dir="rtl" style="text-align: right;">
+
+        <p>
+            مرحباً بكم في موقع مصطفى عماد.
+            هذا الموقع خاص بي، ولا أعرف لماذا أمتلك هذا الموقع،
+            أو كيف حصلت عليه، أو ماذا سأفعل به،
+            ولكن المهم أن لدي موقعاً إلكترونياً وأنت لا تملك واحداً.
+        </p>
+
+        <p>
+            إن كنت تقرأ هذا أو ترى هذا، فاعلم أنك فاشل
+            لأنك لا تمتلك موقعاً إلكترونياً،
+            ولأنك لست مهندساً.
+        </p>
+
+        <p>
+            حرفياً لا أعرف كيف حصلت على هذا الموقع،
+            والآن أقول أي كلام فقط كي أملأ هذه الأسطر الدافئة.
+            لا أعرف ماذا أكتب بعد ذلك، ولا أملك أي فكرة
+            عن الغرض الحقيقي من هذا الموقع.
+            لكن لا بأس، فامتلاك موقع إلكتروني بحد ذاته
+            إنجاز عظيم، على الأقل من وجهة نظري.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Engineer Section -->
+
+<section class="engineer" id="engineer">
+
+    <div class="section-label">
+        02 / PROFESSIONAL IDENTITY
+    </div>
+
+    <h2 dir="rtl" style="text-align: right;">
+        أمر في غاية الأهمية.
+    </h2>
+
+    <div dir="rtl" style="text-align: right;">
+
+        <p>
+            أريد أن أوضح شيئاً مهماً للغاية قبل أن تغادر.
+            أنا مهندس، وأنا مهندس، وأنا مهندس.
+        </p>
+
+        <p>
+            قلتها ثلاث مرات بسبب جنون العظمة.
+            لا أعرف إن كان ذلك دليلاً على الثقة بالنفس
+            أم أنني بدأت أفقد عقلي، لكن الأمر لا يهم.
+            المهم أنني مهندس، ويجب على الجميع معرفة ذلك.
+        </p>
+
+        <p class="engineer-word">
+            أنا مهندس.
+            أنا مهندس.
+            أنا مهندس.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Final Section -->
+
+<section class="final">
+
+    <div class="section-label">
+        03 / THE END
+    </div>
+
+    <h2 dir="rtl">
+        موقعي.<br>
+        <span>كلامي أنا.</span>
+    </h2>
+
+</section>
+
+
+<!-- Footer -->
+
+<footer dir="rtl">
+
+    جميع الحقوق محفوظة لمصطفى عماد © 2026
+
+</footer>
+        All Rights Reserved to Mustafa Emad © 2026
+
+    </footer>
+
+
+</body>
+</html>
+  
